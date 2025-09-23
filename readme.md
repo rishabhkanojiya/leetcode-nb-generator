@@ -130,49 +130,9 @@ Open with Jupyter Lab / Notebook for interactive practice.
 
 **Header cell:**
 
-<div style="display:flex; justify-content:space-between; align-items:center; gap:12px;">
-  <div style="display:flex; align-items:center; gap:12px;">
-    <span style="
-        display:inline-block;
-        width:110px;
-        font-weight:600;
-        padding:2px 8px;
-        border-radius:999px;
-        background:#22c55e1A;
-        color:#22c55e;
-        border:1px solid #22c55e33;
-        font-size:0.9rem;
-        text-align:center;
-        box-sizing:border-box;
-    ">Easy</span>
-    <h5 style="margin:0;">
-      <a href="https://leetcode.com/problems/two-sum/description/" target="_blank" style="text-decoration:none; color:#ffffff;">1. Two Sum</a>
-    </h5>
-  </div>
-  <div style="display:flex; flex-wrap:wrap; justify-content:flex-end;">
-    <span style="
-        display:inline-block;
-        padding:2px 8px;
-        margin:2px 4px;
-        border-radius:999px;
-        background:#f1f5f9;
-        color:#334155;
-        border:1px solid #e2e8f0;
-        font-size:0.85rem;
-        white-space:nowrap;
-    ">Array</span><span style="
-        display:inline-block;
-        padding:2px 8px;
-        margin:2px 4px;
-        border-radius:999px;
-        background:#f1f5f9;
-        color:#334155;
-        border:1px solid #e2e8f0;
-        font-size:0.85rem;
-        white-space:nowrap;
-    ">Hash Map</span>
-  </div>
-</div>
+> 🟢 Easy — [1. Two Sum]()
+>
+> _(Topics: Array, Hash Map)_
 
 <details>
   <summary><b>Notes</b></summary>
